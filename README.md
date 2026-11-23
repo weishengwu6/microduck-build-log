@@ -6,6 +6,12 @@ Microduck 机器人复现、硬件实验与具身智能开发记录。
 
 ## 当前状态
 
+<p align="center">
+  <img src="images/assembly/1.jpg" alt="Microduck 机械组装完成后的整机正面照片" width="480">
+</p>
+
+<p align="center">2026-11-23｜机械部分组装完成，进入电气联调与标定阶段。</p>
+
 **2026-11-23：机械部分组装完成，进入电气联调与标定阶段。** 用户已确认实物舵机为 **飞特 HD-1910-C001**，舵机与 **FE-URT-2** 调试板已到货。通过 USB-C 连接电脑，在 FD V1.9.8.5 中以 COM5、1000000 波特率识别到 ID 1 / HDS1910；外接电源后软件反馈 **6.0 V、30℃、通信正常**。详见 [本次构建日志](docs/build-log/2026-11-23-mechanical-assembly-servo-check.md)。
 
 此前已购主控为 Radxa Zero 3W 1GB，配 64GB TF 卡，舵机采购数量为 16 颗，另已购 HAT、imu_to_dxl、NP-F550 电池、HUB 及所列轴承和紧固件。舵机到货总数与实际安装数量待补齐；逐颗编号、关节零位与方向、IMU 标定、主控部署和整机运动尚未验证。
