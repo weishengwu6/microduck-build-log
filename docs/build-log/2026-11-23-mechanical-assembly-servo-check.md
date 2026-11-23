@@ -6,7 +6,7 @@
 - 飞特舵机与官方购买的调试板已到货，实物型号确认为 **HD-1910-C001** 与 **FE-URT-2**。
 - 使用电脑端 FD 完成单舵机识别与状态读取；接入外部电源后，软件反馈电压由 USB 单独供电时的 4.6 V 变为 **6.0 V**，状态为“通信正常”。
 
-本次证据为用户确认、调试板实物照片、FD 截图和整机装配照片。整机装配照片已归档至 [images/assembly/1.jpg](../../images/assembly/1.jpg)，并展示在仓库首页 README。调试板照片与 FD 原始截图仍保存在本次对话中，后续可存入 `images/wiring/` 与 `images/demos/` 并补充相对链接。
+本次证据为用户确认、调试板实物照片、FD 截图和整机装配照片。整机装配照片已归档至 [机械组装完成照片](../../images/assembly/2026-11-23-microduck-mechanical-assembly.jpg)，并展示在仓库首页 README。调试板照片与 FD 原始截图仍保存在本次对话中，后续可存入 `images/wiring/` 与 `images/demos/` 并补充相对链接。
 
 ## 单舵机检查条件与反馈
 

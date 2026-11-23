@@ -7,7 +7,7 @@ Microduck 机器人复现、硬件实验与具身智能开发记录。
 ## 当前状态
 
 <p align="center">
-  <img src="images/assembly/1.jpg" alt="Microduck 机械组装完成后的整机正面照片" width="480">
+  <img src="images/assembly/2026-11-23-microduck-mechanical-assembly.jpg" alt="Microduck 机械组装完成后的整机正面照片" width="480">
 </p>
 
 <p align="center">2026-11-23｜机械部分组装完成，进入电气联调与标定阶段。</p>
