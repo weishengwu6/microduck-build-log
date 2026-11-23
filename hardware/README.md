@@ -2,6 +2,8 @@
 
 本机已选择飞特舵机路线，采购信息见 [BOM](bom.md)，具体型号与板卡版本见 [设备档案](../docs/device-profile.md)。
 
+**2026-11-23 进度：机械部分组装完成；HD-1910-C001 与 FE-URT-2 已到货，单舵机通信和外接 6 V 供电反馈正常。** 零位标定、整机电气与运动待验证，详见 [构建日志](../docs/build-log/2026-11-23-mechanical-assembly-servo-check.md)。
+
 ## Mechanical｜机械模型与改进
 
 机械模型来自 [fanhao375/microduck-replica-cad Releases](https://github.com/fanhao375/microduck-replica-cad/releases)。实际采用的 release 标签及压缩包文件名待补充。
